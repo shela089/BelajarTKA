@@ -1,0 +1,312 @@
+import type { HistoryChapter } from '../types';
+
+export const materialsPart2: HistoryChapter[] = [
+  {
+    id: 'set-11',
+    setCode: 'SET 11',
+    grade: 'Kelas 12',
+    eraKey: 'pergerakan',
+    title: 'Upaya Mempertahankan Kemerdekaan',
+    subtitle: 'AFNEI/NICA, Perjuangan Bersenjata & Jalur Diplomasi hingga KMB',
+    description:
+      'Pertempuran Surabaya, Bandung Lautan Api, Ambarawa, serta perundingan Linggarjati, Renville, Roem-Royen, hingga Konferensi Meja Bundar.',
+    tag: 'Materi Inti Kelas 12 • Set 11',
+    bgTone: 'peach',
+    illustration: 'monument',
+    recommendedPackageId: 'paket-5',
+    sections: [
+      {
+        id: 's11-bersenjata',
+        title: 'A. Latar Belakang & Perjuangan Bersenjata',
+        summary: 'Kedatangan AFNEI (Sir Philip Christison) diboncengi NICA memicu perlawanan fisik di berbagai daerah.',
+        points: [
+          'Tugas AFNEI: membebaskan tawanan perang Sekutu, menerima penyerahan Jepang, melucuti/memulangkan tentara Jepang, menuntut penjahat perang.',
+          'Pertempuran Surabaya (10 Nov 1945): Tewasnya Brigjen A.W.S. Mallaby (31 Okt) memicu ultimatum Mayjen Mansergh; perlawanan dipimpin Bung Tomo, Sungkono, Gubernur Suryo (diperingati sebagai Hari Pahlawan).',
+          'Bandung Lautan Api (23 Maret 1946): TRI membumihanguskan Bandung Selatan sebelum mundur; gugurnya Mohammad Toha.',
+          'Pertempuran Ambarawa (21 Nov–15 Des 1945): Kolonel Sudirman menerapkan taktik Supit Urang; Kolonel Isdiman gugur (diperingati sebagai Hari Infanteri).',
+        ],
+      },
+      {
+        id: 's11-diplomasi',
+        title: 'B. Perjuangan Diplomasi (1946–1949)',
+        summary: 'Serangkaian perundingan internasional hingga Belanda mengakui kedaulatan Indonesia melalui KMB.',
+        points: [
+          'Pasca AMB I (21 Juli 1947), PBB membentuk KTN (Australia: Richard Kirby, Belgia: Paul van Zeeland, AS: Frank Graham).',
+          'Pasca AMB II (19 Des 1948), Syafruddin Prawiranegara membentuk PDRI di Bukittinggi (20 Des 1948), disusul Serangan Umum 1 Maret 1949, Konferensi New Delhi, dan pembentukan UNCI.',
+        ],
+        table: {
+          headers: ['Perundingan', 'Tokoh Kunci', 'Hasil Utama', 'Dampak'],
+          rows: [
+            ['Linggarjati', 'Sutan Sjahrir, Schermerhorn, Lord Killearn', 'Pengakuan de facto RI (Jawa, Sumatera, Madura); pembentukan RIS & Uni Indonesia-Belanda', 'Sjahrir mundur/diganti Amir Sjarifuddin; memicu AMB I'],
+            ['Renville', 'Amir Sjarifuddin, Abdulkadir Wijoyoatmojo, KTN', 'Garis Van Mook (wilayah RI hanya sebagian Sumatera, Banten, Yogyakarta), penarikan pasukan RI', 'Amir jatuh; memicu AMB II & berdirinya PDRI'],
+            ['Roem-Royen', 'Moh. Roem, van Royen, Merle Cochran', 'Pembebasan pemimpin RI, pengembalian ibu kota Yogyakarta, gencatan senjata, rencana KMB', 'Menuju Konferensi Inter-Indonesia & KMB'],
+            ['Konferensi Inter-Indonesia', 'Moh. Hatta & BFO (Sutan Hamid II, Anak Agung)', 'BFO mendukung tuntutan RI atas kedaulatan tanpa syarat; pembentukan APRIS', 'Kesatuan sikap RI–BFO menjelang KMB'],
+            ['KMB (Den Haag, 1949)', 'Moh. Hatta, Willem Drees, van Maarseveen, Sutan Hamid II, Chritchley', 'Penyerahan kedaulatan RIS (Des 1949), Irian Barat ditunda 1 tahun, utang Belanda 1942–1945 ditanggung RI', 'Belanda mengakui kedaulatan Indonesia (RIS)'],
+          ],
+        },
+      },
+    ],
+  },
+  {
+    id: 'set-12',
+    setCode: 'SET 12',
+    grade: 'Kelas 12',
+    eraKey: 'kontemporer',
+    title: 'Ekonomi Awal Kemerdekaan (1945–1959)',
+    subtitle: 'ORI, Blokade Belanda, Gunting Sjafruddin, Gerakan Benteng & Ali-Baba',
+    description:
+      'Upaya pemerintah menanggulangi kas kosong, hiperinflasi, blokade ekonomi Belanda, hingga nasionalisasi De Javasche Bank.',
+    tag: 'Materi Inti Kelas 12 • Set 12',
+    bgTone: 'peach',
+    illustration: 'monument',
+    recommendedPackageId: 'paket-5',
+    sections: [
+      {
+        id: 's12-1949',
+        title: 'A. Keadaan Ekonomi 1945–1949',
+        summary: 'Mengatasi kekosongan kas negara, inflasi tinggi (3 mata uang beredar), dan blokade ekonomi Belanda.',
+        points: [
+          'Kas kosong: Pinjaman Nasional oleh Menteri Keuangan Ir. Surachman melalui Bank Tabungan Pos (pengembalian 40 tahun, terkumpul Rp 1 Miliar).',
+          'Inflasi tinggi: Mengeluarkan Oeang Republik Indonesia (ORI) pada 25 Okt 1946 (UU No. 19/1946) dan membentuk BNI (1 Nov 1946) dipimpin Margono Djojohadikusumo.',
+          'Menembus Blokade Belanda (Luar Negeri): Program India Rice (bantuan 500.000 ton beras), BTC (Sumitro Djojohadikusumo), Indonesia Office/Indoff (Oetojo Ramelan), KPULN (Ali Jayengprawiro).',
+          'Upaya Dalam Negeri: Konferensi Ekonomi (Darmawan Mangunkusumo), BPPGN/PPN, Planning Board (A.K. Gani), Plan Kasimo (Rencana Produksi 3 Tahun), dan Persatuan Tenaga Ekonomi (B.R. Motik).',
+        ],
+      },
+      {
+        id: 's12-1959',
+        title: 'B. Keadaan Ekonomi 1950–1959',
+        summary: 'Kebijakan ekonomi pada masa Demokrasi Liberal untuk menekan inflasi dan memperkuat pengusaha nasional.',
+        points: [
+          'Gunting Sjafruddin (20 Maret 1950): Menteri Keuangan Syafruddin Prawiranegara memotong nilai uang kertas Rp 2,50 ke atas menjadi setengahnya.',
+          'Gerakan Benteng (Kabinet Natsir, digagas Sumitro Djojohadikusumo): Memberi bantuan kredit/lisensi impor kepada pengusaha pribumi (gagal karena mental konsumtif & penyalahgunaan).',
+          'Gerakan Ali-Baba (Kabinet Ali I, digagas Iskaq Tjokroadisuryo): Kerja sama pengusaha pribumi (Ali) dan non-pribumi/asing (Baba).',
+          'Nasionalisasi De Javasche Bank menjadi Bank Indonesia (UU No. 24/1951, 15 Des 1951, Gubernur BI pertama Syafruddin Prawiranegara) dan UU No. 86/1958 tentang nasionalisasi perusahaan Belanda (KNILM, KLM, dll.).',
+          'Musyawarah Nasional Pembangunan (Kabinet Djuanda) untuk mengatasi ketimpangan pusat dan daerah.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'set-13',
+    setCode: 'SET 13',
+    grade: 'Kelas 12',
+    eraKey: 'kontemporer',
+    title: 'Ancaman Disintegrasi Bangsa (1948–1965)',
+    subtitle: 'PKI Madiun, DI/TII, Andi Azis, RMS, APRA, PRRI/Permesta & G30S/1965',
+    description:
+      'Berbagai konflik ideologi, kepentingan, dan sistem pemerintahan yang mengancam keutuhan NKRI serta langkah penanggulangannya.',
+    tag: 'Materi Inti Kelas 12 • Set 13',
+    bgTone: 'peach',
+    illustration: 'monument',
+    recommendedPackageId: 'paket-5',
+    sections: [
+      {
+        id: 's13-pki-ditii',
+        title: 'A. PKI Madiun 1948 & Gerakan DI/TII',
+        summary: 'Pemberontakan berlatar belakang penolakan kebijakan RERA Kabinet Hatta dan Perundingan Renville.',
+        points: [
+          'PKI Madiun (18 Sep 1948): Dipimpin Amir Sjarifuddin (FDR) & Musso (PKI) memproklamasikan Soviet Republik Indonesia. Ditumpas operasi militer Jenderal Soedirman (Musso tewas di Somoroto, Amir ditangkap di Grobogan).',
+          'DI/TII Jawa Barat (7 Ags 1949): S.M. Kartosuwiryo menolak Renville & RERA, mendirikan NII. Ditumpas dengan Operasi Pagar Betis.',
+          'DI/TII Jawa Tengah: Amir Fatah, M. Mahfud, Kyai Sumolangu; ditumpas Operasi Banteng Negara (Banteng Raiders).',
+          'DI/TII Aceh: Teungku Daud Beureuh kecewa status Aceh diturunkan; diselesaikan lewat Musyawarah Kerukunan Rakyat Aceh (MUKERA).',
+          'DI/TII Sulawesi Selatan (Kahar Muzakar, KGSS ditolak APRIS) & Kalimantan Selatan (Ibnu Hadjar, KRJT ditolak APRIS).',
+        ],
+      },
+      {
+        id: 's13-lainnya',
+        title: 'B. Andi Azis, RMS, APRA, PRRI/Permesta & G30S/1965',
+        summary: 'Pemberontakan pasca-KMB hingga tragedi nasional 30 September 1965.',
+        points: [
+          'Andi Azis (Makassar): Menolak masuknya pasukan APRIS; ditumpas Kolonel Alex Kawilarang.',
+          'RMS (Republik Maluku Selatan): Dipimpin Dr. Soumokil menolak bergabung NKRI; upaya damai Dr. Leimena gagal lalu ditumpas Kolonel Alex Kawilarang.',
+          'APRA (Bandung, 1950): Dipimpin Kapten Raymond Westerling (eks KNIL) bekerja sama dengan Sultan Hamid II; berakhir saat Westerling kabur ke Malaya.',
+          'PRRI/Permesta (1958): Ahmad Husein (Permesta) & Syafruddin Prawiranegara (PRRI) menuntut keadilan pembangunan pusat-daerah; AS terlibat (pilot Allan Pope tertangkap).',
+          'G30S/1965: Dipicu isu Dewan Jenderal & Dokumen Gilchrist. Dewan Revolusi (Letkol Untung) menculik perwira tinggi TNI-AD (Ahmad Yani, Haryono, Suprapto, S. Parman, D.I. Panjaitan, Sutoyo, Pierre Tendean, Karel Sasuit Tubun; serta Katamso & Sugiyono di Yogyakarta).',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'set-14',
+    setCode: 'SET 14',
+    grade: 'Kelas 12',
+    eraKey: 'kontemporer',
+    title: 'Demokrasi Liberal & Terpimpin (1950–1966)',
+    subtitle: 'UUDS 1950, 7 Kabinet, KAA 1955, Dekrit 5 Juli 1959, Manipol USDEK & Trikora',
+    description:
+      'Dinamika politik multipartai era Demokrasi Liberal hingga sistem Presidensil terpusat pada masa Demokrasi Terpimpin.',
+    tag: 'Materi Inti Kelas 12 • Set 14–15',
+    bgTone: 'peach',
+    illustration: 'globe',
+    recommendedPackageId: 'paket-5',
+    sections: [
+      {
+        id: 's14-liberal',
+        title: 'A. Demokrasi Liberal (1950–1959)',
+        summary: 'Sejak 17 Agustus 1950 RIS bubar menjadi NKRI dengan UUDS 1950; ditandai ketidakstabilan politik (7 kabinet dalam 9 tahun).',
+        points: [
+          'Dekrit Presiden 5 Juli 1959: (1) Membubarkan Dewan Konstituante, (2) Kembali ke UUD 1945, (3) Membentuk MPRS & DPAS dalam waktu singkat.',
+        ],
+        table: {
+          headers: ['Kabinet', 'Kebijakan Penting', 'Penyebab Jatuh'],
+          rows: [
+            ['M. Natsir (1950–1951)', 'DPRD, Indonesia masuk PBB, Gerakan Benteng, Senering', 'Mosi tidak percaya Hadikusumo soal DPRD'],
+            ['Sukiman-Suwirjo (1951–1952)', 'Nasionalisasi De Javasche Bank, kerja sama MSA dengan AS', 'MSA dinilai melanggar politik luar negeri bebas aktif'],
+            ['Wilopo (1952–1953)', 'Program penertiban ekonomi & militer', 'Peristiwa Tanjung Morawa & Peristiwa 17 Oktober 1952'],
+            ['Ali–Wongso (1953–1955)', 'Gerakan Ali-Baba, Konferensi Asia-Afrika (KAA Bandung 1955)', 'Konflik pengangkatan Menhan Iwa Kusumasumantri'],
+            ['Ali Sastroamidjojo II (1956–1957)', 'Pembatalan KMB secara sepihak', 'Krisis ekonomi & pergolakan daerah'],
+            ['Djuanda (1957–1959)', 'Zaken Kabinet, Deklarasi Djuanda (batas laut), Panca Karya', 'PRRI/Permesta & Dekrit Presiden 5 Juli 1959'],
+          ],
+        },
+      },
+      {
+        id: 's15-terpimpin',
+        title: 'B. Demokrasi Terpimpin (1959–1966)',
+        summary: 'Kebijakan dalam dan luar negeri Indonesia di bawah kepemimpinan terpusat Presiden Soekarno.',
+        points: [
+          'Kabinet Kerja (Triprogram: sandang-pangan, keamanan, Irian Barat), MANIPOL USDEK sebagai GBHN, MPRS & DPRGR (setelah DPR hasil Pemilu 1955 dibubarkan).',
+          'Pembubaran Masyumi & PSI (17 Ags 1960), pemasyarakatan NASAKOM (memicu polemik Lekra vs Manikebu), KOTI, dan penetapan Presiden Seumur Hidup (MPRS 1963).',
+          'Integrasi Irian Barat: Trikora (19 Des 1961), Komando Mandala (Mayjen Soeharto), Pertempuran Laut Aru (Yos Sudarso gugur), Persetujuan New York (15 Ags 1962), UNTEA (1 Okt 1962–1 Mei 1963), dan Pepera (1969).',
+          'Konfrontasi Malaysia (Dwikora 3 Mei 1963) & Indonesia keluar dari PBB (7 Januari 1965) karena Malaysia diterima sebagai anggota tidak tetap DK PBB.',
+          'Politik Oldefo vs Nefo: Politik Mercusuar (Senayan, Ganefo) dan Politik Poros (Jakarta–Peking–Pyongyang).',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'set-16',
+    setCode: 'SET 16-17',
+    grade: 'Kelas 12',
+    eraKey: 'kontemporer',
+    title: 'Orde Baru hingga Masa Reformasi (1966–Kini)',
+    subtitle: 'TRITURA, Supersemar, Repelita, Reformasi 1998 & Kebijakan Presiden',
+    description:
+      'Lahirnya Orde Baru lewat Supersemar, pembangunan nasional (Trilogi & Repelita), krisis 1998, hingga kebijakan era Habibie sampai Joko Widodo.',
+    tag: 'Materi Inti Kelas 12 • Set 16–17',
+    bgTone: 'peach',
+    illustration: 'monument',
+    recommendedPackageId: 'paket-5',
+    sections: [
+      {
+        id: 's16-orba',
+        title: 'A. Lahirnya & Kebijakan Orde Baru (1966–1998)',
+        summary: 'Berawal dari TRITURA (10 Jan 1966) dan Supersemar (11 Maret 1966) hingga pembangunan jangka panjang.',
+        points: [
+          'TRITURA: (1) Bubarkan PKI dan ormasnya, (2) Bersihkan kabinet Dwikora dari unsur PKI, (3) Turunkan harga sembako.',
+          'Supersemar (11 Maret 1966) diberikan kepada Letjen Soeharto (melalui Basuki Rahmat, M. Yusuf, Amir Mahmud); tindakan awal: membubarkan PKI & menangkap 15 menteri.',
+          'Politik: Pembekuan hubungan RRT (1967), masuk kembali PBB (28 Sep 1966), normalisasi Malaysia (11 Ags 1966), Penataran P4, Pemilu 1971, Fusi Partai 1973 (PDI, PPP, Golkar), Integrasi Timor Timur (1976).',
+          'Ekonomi & Sosbud: UU PMA (1967) & PMDN (1968), Trilogi Pembangunan, Repelita I–V (1969–1994), Revolusi Hijau (swasembada pangan 1984–1989), Wajib Belajar 6 Tahun, Program KB.',
+        ],
+      },
+      {
+        id: 's17-reformasi',
+        title: 'B. Reformasi 1998 & Pemerintahan Pasca-Orde Baru',
+        summary: 'Krisis multidimensi 1997–1998 mengakhiri pemerintahan Soeharto (21 Mei 1998) dan membuka era demokrasi.',
+        points: [
+          'Agenda Reformasi: Adili Soeharto & kroni, Amandemen UUD 1945, Hapus Dwi Fungsi ABRI, Otonomi daerah luas, Supremasi hukum, Pemerintahan bersih dari KKN.',
+          'B.J. Habibie (1998–1999): Melikuidasi bank bermasalah, menguatkan rupiah, kebebasan pers & 48 parpol baru, pembebasan napol, pemisahan Polri dan ABRI, Pemilu 1999, referendum Timor Timur.',
+          'K.H. Abdurrahman Wahid (1999–2001): Menghapus Depsos & Deppen, pengakuan etnis Tionghoa (Imlek libur nasional), Dewan Ekonomi Nasional, Irian Jaya menjadi Papua.',
+          'Megawati Soekarnoputri (2001–2004): Pembentukan KPK, privatisasi BUMN, penyelenggaraan Pemilu Presiden langsung pertama (2004).',
+          'Susilo Bambang Yudhoyono (2004–2014): Penyelesaian konflik Aceh (MoU Helsinki, 15 Ags 2005), Pemilu 2009 & 2014. Dilanjutkan Joko Widodo (2014–...) dengan Kabinet Kerja.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'set-18',
+    setCode: 'SET 18-20',
+    grade: 'Kelas 10',
+    eraKey: 'praaksara',
+    title: 'Peradaban Dunia, Revolusi & Paham Modern',
+    subtitle: 'Peradaban Kuno, Renaissance, Revolusi Besar & Nasionalisme Asia-Afrika',
+    description:
+      'Dari Lembah Sungai Indus–Mesopotamia–Nil–Yunani-Romawi, Maya-Inca-Aztec, hingga Revolusi Industri, Amerika, Perancis, Rusia, dan Nasionalisme Asia.',
+    tag: 'Materi Perluasan Dunia • Set 18–20',
+    bgTone: 'lavender',
+    illustration: 'globe',
+    recommendedPackageId: 'paket-6',
+    sections: [
+      {
+        id: 's18-kuno',
+        title: 'A. Peradaban Kuno Dunia',
+        summary: 'Pusat-pusat peradaban sungai besar serta peradaban klasik Eropa dan Amerika.',
+        points: [
+          'Lembah Sungai Indus (India): Kota Mohenjo Daro–Harappa (bangsa Dravida, sanitasi maju); bangsa Arya melahirkan agama Hindu (Weda: Reg, Sama, Yajur, Atharwa); Buddha oleh Siddharta Gautama (Tripitaka).',
+          'Lembah Sungai Kuning/Huang Ho (Cina): Dinasti Syang (piktograf), Chou (Kong Hu Cu & Tao), Chin (Tembok Besar), Han (kertas), Tang, Sung, Ming.',
+          'Mesopotamia (Eufrat–Tigris): Sumeria, Akkadia (Sargon), Babylonia Lama (Codex Hammurabi), Assyiria (Assurbanipal), Babylonia Baru (Taman Bergantung Nebukadnezar).',
+          'Mesir (Sungai Nil): Piramida, tulisan Hieroglyph (dibaca Champollion), Firaun Menes hingga Ramses II.',
+          'Yunani–Romawi: Polis Athena (demokrasi Solon, filsuf Socrates-Plato-Aristoteles) vs Sparta (militer); Romawi Kerajaan, Republik (Triumvirat I & II), Kekaisaran, Hukum 12 Lempeng.',
+          'Amerika Kuno: Maya (kalender 365 & 260 hari, Tikal), Inca (Machu Picchu), Aztec (Tenochtitlan).',
+        ],
+      },
+      {
+        id: 's19-revolusi',
+        title: 'B. Renaissance & Revolusi Besar Dunia',
+        summary: 'Transformasi pemikiran, industri, dan politik yang membentuk dunia modern.',
+        points: [
+          'Renaissance & Humanisme (abad ke-14–16): Kebangkitan kembali budaya klasik Yunani-Romawi dari zaman kegelapan (Dark Ages); tokoh Da Vinci, Michelangelo, Shakespeare; memicu Reformasi Gereja oleh Martin Luther.',
+          'Revolusi Industri (Inggris): Mesin uap James Watt (1796), Spinning Jenny (Hargreaves); memunculkan kapitalisme modern, buruh, serta UU sosial (Factory Act, Poor Law, Reform Bill).',
+          'Revolusi Amerika (1776): Pajak tinggi (Sugar/Stamp/Currency/Quartering Act), Boston Tea Party (1773), tulisan Common Sense (Thomas Paine), Declaration of Independence (4 Juli 1776, Thomas Jefferson).',
+          'Revolusi Perancis (14 Juli 1789): Penyerbuan Bastille melawan absolutisme Louis XVI; semboyan Liberte, Egalite, Fraternite; masa Convention (Robespierre), Directoire, dan Napoleon.',
+          'Revolusi Rusia (1917): Revolusi Februari (menurunkan Tsar Nicholas II) & Revolusi Oktober (Bolshevik dipimpin Lenin & Trotsky mendirikan Uni Soviet).',
+        ],
+      },
+      {
+        id: 's20-paham',
+        title: 'C. Paham Dunia & Nasionalisme Asia-Afrika',
+        summary: 'Nasionalisme, Liberalisme (Magna Charta, Habeas Corpus, Bill of Rights), Sosialisme, Demokrasi, dan gerakan Asia-Afrika.',
+        points: [
+          'Jepang: Politik Isolasi dibuka oleh Komodor Perry (Perjanjian Shimoda 1854) -> Restorasi Meiji (modernisasi pemerintahan, militer, industri, pendidikan).',
+          'India: The Indian Mutiny (1857), All Indian National Congress (1885), Moslem League (1906), gerakan Mahatma Gandhi (Ahimsa, Hartal, Satyagraha, Swadesi).',
+          'Cina: Perang Candu & Perjanjian Nanking (1842), Wuchang Day (10 Okt 1911), Dr. Sun Yat Sen dengan San Min Chu I (Nasionalisme, Demokrasi, Sosialisme), Kuo Min Tang vs Kun Chang Tang.',
+          'Mesir (Arabi Pasha, Partai Wafd, Gamal Abdul Nasser), Turki (Gerakan Turki Muda & Mustafa Kemal Pasha), Filipina (Jose Rizal, Liga Filipina, Katipunan).',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'set-21',
+    setCode: 'SET 21-22',
+    grade: 'Kelas 12',
+    eraKey: 'kontemporer',
+    title: 'Perang Dunia, Perang Dingin & Organisasi Global',
+    subtitle: 'PD I & II, Perang Dingin, Runtuhnya Uni Soviet, GNB, ASEAN, OKI, APEC & OPEC',
+    description:
+      'Konflik global abad ke-20 (PD I, PD II, Perang Dingin, Teluk, Apartheid) serta peran Indonesia dalam GNB, ASEAN, OKI, MEE, APEC, dan OPEC.',
+    tag: 'Materi Inti Kelas 12 • Set 21–22',
+    bgTone: 'peach',
+    illustration: 'globe',
+    recommendedPackageId: 'paket-6',
+    sections: [
+      {
+        id: 's21-perang',
+        title: 'A. Perang Dunia I, II, Perang Dingin & Peristiwa Mutakhir',
+        summary: 'Konflik global yang mengubah peta politik dunia abad ke-20.',
+        points: [
+          'PD I (1914–1918): Triple Entente vs Triple Alliance; dipicu terbunuhnya Franz Ferdinand (28 Juli 1914); diakhiri Perjanjian Versailles & berdirinya LBB.',
+          'PD II (1939–1945): Blok Sekutu vs Blok Axis; dipicu serangan Jerman ke Polandia (1 Sep 1939) & Jepang ke Pearl Harbour (7 Des 1941); menghasilkan PBB dan Perang Dingin.',
+          'Perang Dingin (AS vs Uni Soviet): Containment Policy, aliansi militer (NATO/SEATO/ANZUS vs Pakta Warsawa), ekonomi (Marshall Plan vs Molotov Plan), dan luar angkasa (Apollo vs Sputnik).',
+          'Peristiwa Mutakhir: Runtuhnya Uni Soviet (Perestroika & Glasnost Gorbachev), Reunifikasi Jerman (3 Okt 1990), Masalah Kamboja (JIM & ICK), Perang Teluk I–III, Apartheid (ANC Afrika Selatan), Pecahnya Yugoslavia.',
+        ],
+      },
+      {
+        id: 's22-organisasi',
+        title: 'B. Pembentukan Organisasi-Organisasi Dunia',
+        summary: 'Peran aktif Indonesia dan komunitas internasional dalam organisasi regional maupun global.',
+        points: [
+          'OPEC (1960): Organisasi negara pengekspor minyak melawan monopoli Seven Sisters (Indonesia bergabung 1962, keluar 2008).',
+          'MEE / EEC (25 Maret 1957, Perjanjian Roma): Kerja sama ekonomi Eropa kelanjutan Montan Union.',
+        ],
+        table: {
+          headers: ['Organisasi', 'Pendirian & Pemrakarsa', 'Tujuan Utama'],
+          rows: [
+            ['Gerakan Non-Blok (GNB)', '1961 (bermula dari KAA 1955) — Tito, Soekarno, Nasser, Nehru, Nkrumah', 'Netral terhadap Blok Barat & Timur; menentang kolonialisme & apartheid'],
+            ['ASEAN', '8 Agustus 1967 (Deklarasi Bangkok) — Adam Malik, Narciso Ramos, Tun Abdul Razak, S. Rajaratnam, Thanat Khoman', 'Pertumbuhan ekonomi, kemajuan sosial-budaya, dan perdamaian Asia Tenggara'],
+            ['OKI', '1969 (reaksi pembakaran Masjid Al-Aqsa, dipelopori Raja Hasan II & Raja Faisal)', 'Solidaritas negara Islam, melindungi tempat suci, mendukung kemerdekaan Palestina'],
+            ['APEC', 'November 1989 di Canberra (gagasan PM Australia Bob Hawke)', 'Perdagangan & investasi bebas dan terbuka di kawasan Asia Pasifik'],
+          ],
+        },
+      },
+    ],
+  },
+];
